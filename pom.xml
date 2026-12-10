@@ -82,11 +82,11 @@
         <artifactId>commons-codec</artifactId>
         <version>1.17.0</version>
       </dependency>
-      <!-- Align Jackson with ODP Hadoop 3.3.6.6 (2.21.4) for RequireUpperBoundDeps -->
+      <!-- Pin Jackson 2.21.8 to match trino-hive-jdbc. Hadoop 3.3.6.7 requests 2.21.7. -->
       <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
         <artifactId>jackson-core</artifactId>
-        <version>2.21.4</version>
+        <version>2.21.8</version>
       </dependency>
       <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
@@ -96,7 +96,13 @@
       <dependency>
         <groupId>com.fasterxml.jackson.core</groupId>
         <artifactId>jackson-databind</artifactId>
-        <version>2.21.4</version>
+        <version>2.21.8</version>
+      </dependency>
+      <!-- kerb-common 2.1.2 requests 2.22.0; hadoop-common brings 2.16.1 -->
+      <dependency>
+        <groupId>commons-io</groupId>
+        <artifactId>commons-io</artifactId>
+        <version>2.22.0</version>
       </dependency>
     </dependencies>
   </dependencyManagement>
@@ -105,12 +111,12 @@
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-core</artifactId>
-      <version>2.21.4</version>
+      <version>2.21.8</version>
     </dependency>
     <dependency>
       <groupId>com.fasterxml.jackson.core</groupId>
       <artifactId>jackson-databind</artifactId>
-      <version>2.21.4</version>
+      <version>2.21.8</version>
     </dependency>
 
     <dependency>
@@ -356,9 +362,15 @@
     </dependency>
 
     <dependency>
+      <groupId>commons-io</groupId>
+      <artifactId>commons-io</artifactId>
+      <version>2.22.0</version>
+    </dependency>
+
+    <dependency>
       <groupId>com.google.guava</groupId>
       <artifactId>guava</artifactId>
-      <version>33.1.0-jre</version>
+      <version>33.7.2-jre</version>
       <exclusions>
         <exclusion>
           <groupId>com.google.guava</groupId>
@@ -370,7 +382,7 @@
     <dependency>
       <groupId>org.xerial.snappy</groupId>
       <artifactId>snappy-java</artifactId>
-      <version>1.1.10.4</version>
+      <version>1.1.10.9</version>
     </dependency>
 
     <dependency>
