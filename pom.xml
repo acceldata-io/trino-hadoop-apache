@@ -556,6 +556,7 @@
                   <exclude>com.google.guava:guava</exclude>
                   <exclude>com.google.j2objc:j2objc-annotations</exclude>
                   <exclude>org.checkerframework:checker-qual</exclude>
+                  <exclude>org.jspecify:jspecify</exclude>
                   <exclude>org.xerial.snappy:snappy-java</exclude>
                   <exclude>org.lz4:lz4-java</exclude>
                   <exclude>com.squareup.okhttp3:okhttp</exclude>
